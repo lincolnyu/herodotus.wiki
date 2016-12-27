@@ -1,5 +1,5 @@
-# [Linear change tracking]
+# [[Linear change tracking]]
 
-# [Hierarchical change tracking]
+# [[Hierarchical change tracking]]
 
-# [Project Almanac]
+# [[Project Almanac]]
