@@ -9,7 +9,7 @@ It currently supports
 
 A demo app with a canvas allowing creating and changing of lines is provided. All the changes to the canvas are being tracked, displayed in the list view through MVVM binding and can be undone/redone.
 
-The original source code of the framework was based on that in [ysioAssist](https://physioassist.codeplex.com/) a WPF application with very little change. And it can clearly be seen that with even less effort this source code can be ported back to WPF.
+The original source code of the framework was based on that in [Physio Assist](https://github.com/lincolnyu/physioassist/) a WPF application with very little change. And it can clearly be seen that with even less effort this source code can be ported back to WPF.
 
 [[Development Documentation]]
 
